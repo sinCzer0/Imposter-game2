@@ -1,0 +1,16 @@
+// JSON file: fun_elements.json
+{
+"backgrounds": [
+"linear-gradient(135deg, #ff512f, #dd2476, #f7b733, #fc4a1a)",
+"linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d)",
+"linear-gradient(135deg, #00c6ff, #0072ff, #00ff7f, #ff00ff)"
+],
+"floatingEmojis": {
+"NBA": ["🏀", "🏆", "⛹️"],
+"Movies": ["🎬", "🍿", "⭐"],
+"VideoGames": ["🎮", "🕹️", "👾"],
+"Anime": ["🌸", "🐉", "👘"],
+"Rappers": ["🎤", "🎧", "💿"]
+},
+"buttonAnimations": ["bounce", "shake", "pulse"]
+}
